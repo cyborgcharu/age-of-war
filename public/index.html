@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+<title>Age of War — 2 Player</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <header id="topbar">
+      <div class="stat"><span class="label">GOLD</span><span id="gold" class="val gold">0</span></div>
+      <div class="stat"><span class="label">XP</span><span id="xp" class="val xp">0</span></div>
+      <div class="stat"><span class="label">AGE</span><span id="age" class="val">Stone</span></div>
+      <div class="stat grow"><span class="label">YOUR BASE</span>
+        <div class="bar"><div id="myBaseBar" class="fill me"></div></div></div>
+      <div class="stat grow"><span class="label">ENEMY BASE</span>
+        <div class="bar"><div id="foeBaseBar" class="fill foe"></div></div></div>
+    </header>
+
+    <canvas id="game" width="1000" height="380"></canvas>
+
+    <div id="controls">
+      <div class="group"><div class="gtitle">Units <small id="queueInfo"></small></div>
+        <div id="unitBtns" class="btns"></div></div>
+      <div class="group"><div class="gtitle">Turrets <small id="turretInfo"></small></div>
+        <div id="turretBtns" class="btns"></div></div>
+      <div class="group"><div class="gtitle">Advance</div>
+        <div class="btns"><button id="evolveBtn" class="btn evolve" disabled>Evolve</button></div></div>
+    </div>
+  </div>
+
+  <div id="overlay" class="overlay">
+    <div class="card">
+      <h1 id="ovTitle">Age of War — 2 Player</h1>
+      <p id="ovText">Connecting…</p>
+      <button id="ovBtn" class="btn" style="display:none">Play again</button>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
